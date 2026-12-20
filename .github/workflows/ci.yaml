@@ -119,7 +119,7 @@ jobs:
           path: screenshots/
           retention-days: 30
       - name: Visual Regression Test
-        uses: reg-viz/reg-actions@v2
+        uses: reg-viz/reg-actions@v4
         with:
           github-token: '${{ secrets.GITHUB_TOKEN }}'
           image-directory-path: './screenshots'
