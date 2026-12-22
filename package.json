@@ -28,7 +28,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "hono": "^4.9.0",
+    "hono": "^5.0.0",
     "honox": "^0.1.44"
   },
   "devDependencies": {
